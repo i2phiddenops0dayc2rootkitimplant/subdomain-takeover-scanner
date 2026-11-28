@@ -1,0 +1,37 @@
+[
+  {
+    "service": "static-site-host",
+    "description": "Hosting role for documentation or project pages with a per-tenant site namespace.",
+    "cname_pattern": "^(?:[A-Za-z0-9-]+\\.)*tenant-pages\\.example$",
+    "expected_signature": "The site you were looking for does not exist",
+    "confidence": "medium"
+  },
+  {
+    "service": "object-storage-site",
+    "description": "Object storage bucket used as a static website endpoint.",
+    "cname_pattern": "^(?:[A-Za-z0-9-]+\\.)*site-bucket\\.example$",
+    "expected_signature": "NoSuchBucket",
+    "confidence": "high"
+  },
+  {
+    "service": "build-preview-host",
+    "description": "Per-branch preview environment published by a build platform.",
+    "cname_pattern": "^(?:[A-Za-z0-9-]+\\.)*preview-apps\\.example$",
+    "expected_signature": "Project not found",
+    "confidence": "medium"
+  },
+  {
+    "service": "helpdesk-host",
+    "description": "Customer portal that returns a tenant-specific missing page.",
+    "cname_pattern": "^(?:[A-Za-z0-9-]+\\.)*support-portal\\.example$",
+    "expected_signature": "Help center not found",
+    "confidence": "medium"
+  },
+  {
+    "service": "cdn-alias",
+    "description": "CDN alias with a default origin-not-configured response.",
+    "cname_pattern": "^(?:[A-Za-z0-9-]+\\.)*edge-alias\\.example$",
+    "expected_signature": "The origin has not been configured",
+    "confidence": "low"
+  }
+]

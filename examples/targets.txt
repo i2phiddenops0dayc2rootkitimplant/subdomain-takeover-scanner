@@ -1,0 +1,3 @@
+docs.example.com
+status.example.com
+assets.example.com
